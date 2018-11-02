@@ -1,4 +1,4 @@
-Welcome to the TownyPlots wiki!
+**Welcome to the TownyPlots wiki!**
 
 You can check out: 
 
