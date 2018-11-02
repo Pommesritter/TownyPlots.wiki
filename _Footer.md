@@ -1,1 +1,1 @@
-Guten Morgen
+Did you know that this plugin was made by a single person?
