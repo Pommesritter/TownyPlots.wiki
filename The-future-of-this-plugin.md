@@ -2,7 +2,7 @@
 
 **The bad message is,** i am not very much likely to be actively working on TownyPlots. Additionally, i cannot login to bukkit, so don't expect any changes there. You could aswell check out my [GSplugin](https://github.com/herbertsfundgrube/GSplugin).
 
-My future main project will be a standalone server software called **"Civitas"**. 
+### My future main project will be a standalone server software called **"Civitas"**. 
 
 It aims to create a RPG Server interface which provides a world aswell as functions to describe what is happening within that world, including:
 
