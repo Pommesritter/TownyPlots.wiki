@@ -1,1 +1,1 @@
-Did you know that this plugin was made by a single person?
+[The future of this plugin](https://github.com/Pommesritter/TownyPlots/wiki/The-future-of-this-plugin)
