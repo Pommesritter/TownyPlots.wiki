@@ -3,7 +3,7 @@
 **The bad message is,** i am not very much likely to be actively working on TownyPlots. Additionally, i cannot login to bukkit, so don't expect any changes there. 
 But, because i've put many effords into this plugin years ago, i will try to keep it compatible with the current *spigot*-version. 
 
-If [the .jar-file](https://github.com/Pommesritter/TownyPlots/blob/master/TownyPlots.jar) is not up-to-date, please head to [the issues section](https://github.com/Pommesritter/TownyPlots/issues)
+If [the .jar-file](https://github.com/Pommesritter/TownyPlots/blob/master/TownyPlots.jar) is not up-to-date, please head to [the issues section](https://github.com/Pommesritter/TownyPlots/issues). I will recieve an e-mail.
 
 You could aswell check out my [GSplugin](https://github.com/herbertsfundgrube/GSplugin/tree/master/GSplugin). It has become more of a side project tho. And please, if you are interested, just read the following announcement.
 
