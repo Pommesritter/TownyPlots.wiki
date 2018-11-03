@@ -1,8 +1,15 @@
 # Will there be any active continuation and/or maintenace?
 
-**The bad message is,** i am not very much likely to be actively working on TownyPlots. Additionally, i cannot login to bukkit, so don't expect any changes there. You could aswell check out my [GSplugin](https://github.com/herbertsfundgrube/GSplugin).
+**The bad message is,** i am not very much likely to be actively working on TownyPlots. Additionally, i cannot login to bukkit, so don't expect any changes there. 
+But, because i've put many effords into this plugin years ago, i will try to keep it compatible with the current *spigot*-version. 
 
-### My future main project will be a standalone server software called **"[Civitas](https://gitlab.com/herbertsfundgrube/civitasserver)"**. 
+If [the .jar-file](https://github.com/Pommesritter/TownyPlots/blob/master/TownyPlots.jar) is not up-to-date, please head to [the issues section](https://github.com/Pommesritter/TownyPlots/issues)
+
+You could aswell check out my [GSplugin](https://github.com/herbertsfundgrube/GSplugin/tree/master/GSplugin). It has become more of a side project tho. And please, if you are interested, just read the following announcement.
+
+### My future main project...
+
+...will be a standalone server software called **"[Civitas](https://gitlab.com/herbertsfundgrube/civitasserver)"**. 
 
 It aims to create a RPG Server interface which provides a world aswell as functions to describe what is happening within that world, including:
 
