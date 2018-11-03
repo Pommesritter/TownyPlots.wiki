@@ -1,9 +1,10 @@
 **Welcome to the TownyPlots wiki!**
 
-You can check out: 
+Hey there! I am glad you came here.
 
-- [Buildings](https://github.com/Pommesritter/TownyPlots/wiki/Buildings)
+This wiki contains information about TownyPlots and links to similiar projects.
 
-- [Configuration](https://github.com/Pommesritter/TownyPlots/wiki/Buildings)
+You can see wiki pages in the sidebar and down below. You can find information on how to setup the plugin and a function overview.
 
-- [The future of this plugin](https://github.com/Pommesritter/TownyPlots/wiki/The-future-of-this-plugin)
+Have a nice day!
+
