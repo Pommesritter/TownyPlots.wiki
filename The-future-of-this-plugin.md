@@ -6,7 +6,9 @@
 
 If [the .jar-file](https://github.com/Pommesritter/TownyPlots/blob/master/TownyPlots.jar) is not up-to-date, please head to [the issues section](https://github.com/Pommesritter/TownyPlots/issues). I will recieve an e-mail.
 
-You could aswell check out my [GSplugin](https://github.com/herbertsfundgrube/GSplugin/tree/master/GSplugin). It has become more of a side project tho. And please, if you are interested, just read the following announcement.
+You could aswell check out my [GSplugin](https://github.com/herbertsfundgrube/GSplugin/tree/master/GSplugin). It has become more of a side project tho. 
+
+**But, if you are interested in working on a bigger project, the following might be interesting for you.**
 
 ### My future main project...
 
