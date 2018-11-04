@@ -29,7 +29,7 @@ It aims to create a RPG Server interface which provides a world aswell as functi
 - Enchantments of weaponry
 
 
-I have only wirtten the most basic functions of it so far, thus the source code has not yet been published.
-First build will most likely be when the file interface is fully functional.
+I have only wirtten the most basic functions of it so far.
+First official build will most likely be when the file interface is fully functional and the Saveable-Classes have been written.
 
 Once Civitas reaches its first releasable stage (basic world functions implemented), i think about writing a bukkit plugin to virtualize the Civitas world on a bukkit server. This means: Such a bukkit plugin would recieve its data from a Civitas Server.
