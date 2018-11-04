@@ -1,7 +1,8 @@
 # Will there be any active continuation and/or maintenace?
 
-**The bad message is,** i am not very much likely to be actively working on TownyPlots. Additionally, i cannot login to bukkit, so don't expect any changes there. 
-But, because i've put many effords into this plugin years ago, i will try to keep it compatible with the current *spigot*-version. 
+*The bad message is,* i am not very much likely to be actively working on TownyPlots. Please do not expect new features periodically (best dont expect them at all). 
+ 
+**But**, because i've put many effords into this plugin years ago, i will try to keep it compatible with the current *spigot*-version. 
 
 If [the .jar-file](https://github.com/Pommesritter/TownyPlots/blob/master/TownyPlots.jar) is not up-to-date, please head to [the issues section](https://github.com/Pommesritter/TownyPlots/issues). I will recieve an e-mail.
 
