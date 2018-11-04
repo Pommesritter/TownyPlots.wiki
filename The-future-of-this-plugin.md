@@ -8,7 +8,7 @@ If [the .jar-file](https://github.com/Pommesritter/TownyPlots/blob/master/TownyP
 
 You could aswell check out my [GSplugin](https://github.com/herbertsfundgrube/GSplugin/tree/master/GSplugin). It has become more of a side project tho. 
 
-**But, if you are interested in working on a bigger project, the following might be interesting for you.**
+**Also, if you are interested in working on a bigger project, the following might be interesting for you.**
 
 ### My future main project...
 
