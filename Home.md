@@ -2,11 +2,15 @@
 
 **Welcome to the TownyPlots wiki!**
 
-Hey there! I am glad you came here.
+First of all, please read [this](https://github.com/Pommesritter/TownyPlots/wiki/The-future-of-this-plugin) note. The project "TownyPlots" will - most likely - not be updated frequently.
 
-This wiki contains information about TownyPlots and links to similiar projects.
+This wiki contains all the important information about the plugin. You can use the header or the side bar to navigate through the pages.
 
-You can see wiki pages in the sidebar and down below. You can find information on how to setup the plugin and a function overview.
+Also remember that the plugin requires
+- [Towny](http://palmergames.com/towny/Towny) 
+- and [Vault](https://dev.bukkit.org/projects/vault) 
+
+to run properly. Make sure to use these.
 
 Have a nice day!
 
