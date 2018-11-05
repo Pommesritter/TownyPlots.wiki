@@ -1,3 +1,5 @@
+### [Home](https://github.com/Pommesritter/TownyPlots/wiki) | [Buildings](https://github.com/Pommesritter/TownyPlots/wiki/buildings) | [Commands and Permissions](https://github.com/Pommesritter/TownyPlots/wiki/Commands-and-Permissions) | [Config](https://github.com/Pommesritter/TownyPlots/wiki/Configuration)
+
 # Will there be any active continuation and/or maintenace?
 
 *The bad message is,* i am not very much likely to be actively working on TownyPlots. Please do not expect new features periodically (best dont expect them at all). 
