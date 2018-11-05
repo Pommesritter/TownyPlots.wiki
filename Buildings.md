@@ -2,7 +2,7 @@
 
 ---
 
-### [Home](https://github.com/Pommesritter/TownyPlots/wiki) | Buildings | [Commands and Permissions](https://github.com/Pommesritter/TownyPlots/wiki/Commands-and-Permissions) | [Config](https://github.com/Pommesritter/TownyPlots/wiki/Configuration)
+### [Home](https://github.com/Pommesritter/TownyPlots/wiki/Wiki-Home) | Buildings | [Commands and Permissions](https://github.com/Pommesritter/TownyPlots/wiki/Commands-and-Permissions) | [Config](https://github.com/Pommesritter/TownyPlots/wiki/Configuration)
 
 ***
 
