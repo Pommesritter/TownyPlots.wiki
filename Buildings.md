@@ -1,5 +1,8 @@
 ### [Home](https://github.com/Pommesritter/TownyPlots/wiki) | Buildings | [Commands and Permissions](https://github.com/Pommesritter/TownyPlots/wiki/Commands-and-Permissions) | [Config](https://github.com/Pommesritter/TownyPlots/wiki/Configuration)
 
+***
+
+
 This page contains a list of all available building types; also i listed the input and output materials seperately.
 ## **Lumberman's hut**
 
