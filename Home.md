@@ -1,9 +1,11 @@
+## [Project Home](https://github.com/Pommesritter/TownyPlots/blob/master/README.md#townyplots) | **Wiki** | [Issues and Bugs](https://github.com/Pommesritter/TownyPlots/issues) |  [Development Status](https://github.com/Pommesritter/TownyPlots/projects) | [Downloads](https://github.com/Pommesritter/TownyPlots/tree/master/downloads)
+
+---
+
 ### Home | [Buildings](https://github.com/Pommesritter/TownyPlots/wiki/buildings) | [Commands and Permissions](https://github.com/Pommesritter/TownyPlots/wiki/Commands-and-Permissions) | [Config](https://github.com/Pommesritter/TownyPlots/wiki/Configuration)
 
 ***
 
-
-### [Link to project home](https://github.com/Pommesritter/TownyPlots/blob/master/README.md#townyplots)
 
 **Welcome to the TownyPlots wiki!**
 
