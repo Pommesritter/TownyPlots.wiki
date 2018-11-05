@@ -4,7 +4,7 @@
  
 **But**, because i've put many efforts into this plugin years ago, i will try to keep it compatible with the current *spigot*-version. 
 
-If the current .jar-file should not be not up-to-date, please head to [the issues section](https://github.com/Pommesritter/TownyPlots/issues). I will recieve an e-mail.
+If the current .jar-file should not be up-to-date, please head to [the issues section](https://github.com/Pommesritter/TownyPlots/issues). I will recieve an e-mail.
 
 **Also, if you are interested in working on a bigger project, the following might be good to read**
 
