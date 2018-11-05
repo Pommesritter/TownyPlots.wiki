@@ -1,3 +1,5 @@
+### [Home](https://github.com/Pommesritter/TownyPlots/wiki) | [Buildings](https://github.com/Pommesritter/TownyPlots/wiki/buildings) | Commands and Permissions | [Config](https://github.com/Pommesritter/TownyPlots/wiki/Configuration)
+
 ### Commands
 /plottype [type] - Set plot Type
 /plottype reset - Reset plot type
