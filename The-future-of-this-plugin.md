@@ -2,13 +2,11 @@
 
 *The bad message is,* i am not very much likely to be actively working on TownyPlots. Please do not expect new features periodically (best dont expect them at all). 
  
-**But**, because i've put many effords into this plugin years ago, i will try to keep it compatible with the current *spigot*-version. 
+**But**, because i've put many efforts into this plugin years ago, i will try to keep it compatible with the current *spigot*-version. 
 
-If [the .jar-file](https://github.com/Pommesritter/TownyPlots/blob/master/TownyPlots.jar) is not up-to-date, please head to [the issues section](https://github.com/Pommesritter/TownyPlots/issues). I will recieve an e-mail.
+If the current .jar-file should not be not up-to-date, please head to [the issues section](https://github.com/Pommesritter/TownyPlots/issues). I will recieve an e-mail.
 
-You could aswell check out my [GSplugin](https://github.com/herbertsfundgrube/GSplugin/tree/master/GSplugin). It has become more of a side project tho. 
-
-**Also, if you are interested in working on a bigger project, the following might be interesting for you.**
+**Also, if you are interested in working on a bigger project, the following might be good to read**
 
 ### My future main project...
 
