@@ -1,1 +1,1 @@
-Please do always note that this project isn't really actively supported anymore.
+Please remember that this project isn't really actively supported anymore.
