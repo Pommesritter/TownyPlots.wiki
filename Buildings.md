@@ -1,4 +1,3 @@
-# Buildings
 
 This page contains a list of all available building types; also i listed the input and output materials seperately.
 ## **Lumberman's hut**
