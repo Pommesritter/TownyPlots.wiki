@@ -16,7 +16,7 @@ If the current .jar-file should not be up-to-date, please head to [the issues se
 
 ### My future main project...
 
-...will be a standalone server software called **"[Civitas](https://gitlab.com/herbertsfundgrube/civitasserver)"**. 
+...will be a standalone server software called **"[Project Civitas](https://github.com/Pommesritter/ProjectCivitas)"**. 
 
 It aims to create a RPG Server interface which provides a world aswell as functions to describe what is happening within that world, including:
 
