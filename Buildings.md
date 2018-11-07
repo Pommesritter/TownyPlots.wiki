@@ -58,8 +58,11 @@ The Sheep Farm is similiar to the woodcutting hut: It levels when you add blocks
 ## Wheat Farm
 
 Input:
-Hoes (Only required if you want the soil made ready automatic)
+- Hoes (Only required if you want the soil made ready automatic)
+
 Output:
-Wheat
-Description:
+- Wheat
+
+### Description:
+
 The Wheat farm will automatically make the dirt within it's range (dependent on level) to soil, plant seeds and harvest wheat.
